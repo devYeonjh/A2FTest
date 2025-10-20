@@ -1,0 +1,46 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "Modules": [
+    {
+      "Name": "TTSxA2F",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "KokoroTTS",
+      "Type": "Runtime",
+      "LoadingPhase": "PostConfigInit"
+    },
+    {
+      "Name": "KokoroTTStest",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "FriendlyName": "TTSxA2F",
+  "Description": "Text-to-Speech integration with NVIDIA Audio2Face",
+  "Category": "Audio",
+  "CreatedBy": "Your Name",
+  "CreatedByURL": "",
+  "DocsURL": "",
+  "MarketplaceURL": "",
+  "SupportURL": "",
+  "CanContainContent": "true",
+  "Installed": false,
+  "IsBetaVersion": false,
+  "Plugins": [
+    {
+      "Name": "NV_ACE_Reference",
+      "Enabled": true,
+      "SupportedTargetPlatforms": null
+    },
+    {
+      "Name": "NNERuntimeORT",
+      "Enabled": true,
+      "SupportedTargetPlatforms": null
+    }
+  ],
+  "SupportedTargetPlatforms": null
+}
