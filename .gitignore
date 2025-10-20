@@ -168,3 +168,19 @@ node_modules/
 # Task files
 # tasks.json
 # tasks/ 
+
+.cursor/
+.claude/
+.idea/
+.github/
+.taskmaster/
+.vs/
+.vscode/
+kokoro-onnx-main/
+.env
+.mcp.json
+.vsconfig
+AGENTS.md
+CLAUDE.md
+convert_voices.py
+.cursorignore
